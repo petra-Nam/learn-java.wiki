@@ -24,6 +24,7 @@ The inner if checks the second condition (condition2) only if the first conditio
 The else handles the case when the first condition is false, and you can place further conditions inside it if needed.
 
 Example: Ticket Price Calculator
+https://github.com/petra-Nam/petra/blob/main/TicketPriceCalculator.java
 
 Benefits of Nested Conditions
 Flexibility: Nested conditions allow for handling complex decision-making in a structured manner.
